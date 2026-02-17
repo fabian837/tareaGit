@@ -1,0 +1,6 @@
+1.- Primero reviso con un git --version, si es que lo tengo instalado
+2.- Con anterioridad ya había configurado mi nombre pero
+de todas formas lo verifico con git --list
+3.-Ahora creo una carpeta para el proyecto y accedo a la carpeta
+4.- Realizo un Git init, para iniciar un nuevo repositorio
+
