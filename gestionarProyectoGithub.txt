@@ -3,4 +3,8 @@
 de todas formas lo verifico con git --list
 3.-Ahora creo una carpeta para el proyecto y accedo a la carpeta
 4.- Realizo un Git init, para iniciar un nuevo repositorio
-
+5.- Agrego los archivos y adicionalmente realizo un git commit
+6.- Luego intento vincular mi repositorio local con GITHUB y lo verifico
+7.- Y luego subo mi primer commit
+8.- Creo una nueva rama y la cambio, y verifico en que rama estoy
+9.- 
